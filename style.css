@@ -1,0 +1,38 @@
+#oucontainer {
+  margin: 0px;
+  background-color: rgb(210, 212, 212);
+  display: grid;
+  place-items: center;
+  height: 100dvh;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+#incontainer {
+  display: grid;
+  background-color: #fff;
+  grid-template-columns: repeat(3, auto);
+}
+.cell {
+  background-color: #fff;
+  border: 2px solid;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  text-align: center;
+  line-height: 60px;
+  font-size: 3rem;
+  font-weight: bold;
+}
+#playBtn {
+  padding: 10px 40px;
+  background-color: rgb(37, 172, 37);
+  border: none;
+  font-weight: bold;
+  color: white;
+  border-radius: 6px;
+}
+#playBtn:hover {
+  opacity: 0.8;
+}
+#playBtn:active {
+  color: black;
+}
